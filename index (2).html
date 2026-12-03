@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Deutsche Geschichte — perjalanan sejarah Jerman dari bangsa Germanik hingga pembagian Jerman.">
+<title>Deutsche Geschichte — Arsip Sejarah Jerman</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--bg:#f1eee8;--paper:#fffefa;--ink:#20252b;--muted:#6d737b;--red:#a52b32;--gold:#b28a4b;--line:#e5dfd4;--night:#171d24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.75}
+a{color:inherit}.topbar{height:72px;background:var(--night);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,22px);border-bottom:1px solid #ffffff18}
+.logo{font-weight:700;letter-spacing:2px;font-size:13px}.logo b{color:#d2ad70}.topbar nav{display:flex;gap:25px}.topbar nav a{text-decoration:none;color:#d9dce0;font-size:12px}
+.hero{background:linear-gradient(110deg,#171d24f5,#252d35e8),url('https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;padding:100px max(7vw,24px) 110px;position:relative}
+.hero-inner{max-width:1120px;margin:auto}.kicker{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#d2ad70;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif}h1{font-size:clamp(48px,8vw,92px);line-height:1.02;max-width:850px;margin:20px 0}
+.hero p{max-width:650px;color:#d7dce0;font-size:15px}.hero-meta{margin-top:35px;display:flex;flex-wrap:wrap;gap:10px}.hero-meta span{border:1px solid #ffffff40;padding:7px 12px;border-radius:2px;font-size:11px;color:#e6e8e9}
+.hero:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,var(--red) 0 33.33%,#20252b 33.33% 66.66%,var(--gold) 66.66%)}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}.intro{margin-top:-34px;position:relative;background:var(--paper);padding:30px 34px;box-shadow:0 15px 45px #24242410;border:1px solid var(--line)}
+.intro h2{font-size:29px;margin:5px 0 8px}.intro p{margin:0;color:#555d65;font-size:14px}
+.section-title{margin:65px 0 22px;display:flex;justify-content:space-between;align-items:end;gap:15px}.section-title h2{font-size:34px;margin:0}.section-title p{font-size:12px;color:var(--muted);margin:0}
+.controls{display:flex;gap:10px;margin:0 0 22px;flex-wrap:wrap}.search{flex:1;min-width:220px;border:1px solid var(--line);background:var(--paper);padding:12px 14px;font:13px 'DM Sans';outline:none}.search:focus{border-color:var(--gold)}
+.filter{border:1px solid var(--line);background:var(--paper);padding:10px 13px;font:12px 'DM Sans';color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.topic{background:var(--paper);border:1px solid var(--line);transition:.2s;scroll-margin-top:20px}.topic:hover{border-color:#c9b58f;transform:translateY(-2px)}
+.topic summary{list-style:none;cursor:pointer;padding:23px 25px;position:relative}.topic summary::-webkit-details-marker{display:none}.topic summary:after{content:"＋";position:absolute;right:22px;top:24px;color:var(--red);font-size:20px;font-weight:400}.topic[open] summary:after{content:"−"}
+.topic-num{font-size:10px;letter-spacing:2px;color:var(--red);font-weight:700}.topic h3{font-size:23px;line-height:1.25;margin:7px 35px 8px 0}.teaser{font-size:13px;color:#69717a;margin:0;max-width:95%}
+.topic-body{border-top:1px solid var(--line);padding:18px 25px 24px;color:#4d555e;font-size:13px}.topic-body p{margin:0 0 12px}.topic-body h4{font-family:'DM Sans';font-size:12px;color:var(--ink);margin:17px 0 5px;text-transform:uppercase;letter-spacing:1px}.topic-body ul{padding-left:19px;margin:5px 0 12px}.topic-body li{margin:4px 0}.fact{background:#f5f0e6;border-left:3px solid var(--gold);padding:10px 13px;margin-top:15px;color:#555044}
+.timeline{margin:60px 0;background:var(--night);color:white;padding:32px}.timeline h2{font-size:30px;margin:0 0 20px}.timeline-list{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.time-item{border-top:2px solid var(--gold);padding-top:12px}.time-item strong{display:block;color:#d7b77e;font-size:12px}.time-item span{font-size:12px;color:#d5d9dd}
+.profile{background:var(--paper);border:1px solid var(--line);padding:28px 30px;margin:45px 0 70px}.profile h2{font-size:27px;margin:0 0 15px}.profile-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px 25px}.profile-grid div{border-bottom:1px solid var(--line);padding:7px 0;font-size:13px}.profile-grid b{color:#6c5940}
+footer{background:#11171e;color:#9da5ad;text-align:center;padding:25px;font-size:11px}footer strong{color:#d1b27a}
+@media(max-width:720px){.topbar{height:auto;padding:18px 20px;align-items:flex-start;gap:14px;flex-direction:column}.topbar nav{gap:17px}.hero{padding:75px 23px 85px}.grid{grid-template-columns:1fr}.section-title{display:block}.section-title p{margin-top:5px}.timeline-list{grid-template-columns:1fr 1fr}.profile-grid{grid-template-columns:1fr}.intro{padding:23px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<div class="logo">DEUTSCHE <b>GESCHICHTE</b></div>
+<nav><a href="#materi">MATERI</a><a href="#linimasa">LINIMASA</a><a href="#profil">IDENTITAS</a></nav>
+</header>
+<section class="hero">
+<div class="hero-inner">
+<div class="kicker">Geschichte verstehen · Memahami sejarah</div>
+<h1>Jejak Sejarah<br>Jerman.</h1>
+<p>Dari masyarakat Germanik hingga Jerman yang terbagi setelah Perang Dunia II. Sebuah perjalanan untuk memahami peristiwa, tokoh, gagasan, dan perubahan yang membentuk sejarah Jerman.</p>
+<div class="hero-meta"><span>DEUTSCHE GESCHICHTE</span><span>14 KAPITEL · 14 TOPIK</span><span>PEMBELAJARAN SEJARAH</span></div>
+</div>
+</section>
+<main class="wrap">
+<section class="intro">
+<div class="kicker">Willkommen · Selamat datang</div>
+<h2>Sejarah bukan sekadar menghafal tahun</h2>
+<p>Sejarah Jerman terbentuk melalui proses panjang: pertemuan berbagai masyarakat, perubahan kekuasaan, konflik agama, perkembangan pemikiran, industrialisasi, perang, dan pembentukan negara modern. Pilih salah satu topik di bawah ini untuk membuka pembahasan lebih lengkap. Setiap bagian memuat gambaran umum, peristiwa penting, dan alasan mengapa topik tersebut berpengaruh.</p>
+</section>
+<div class="section-title" id="materi"><h2>Arsip Materi</h2><p>Klik judul atau tanda + untuk membaca selengkapnya</p></div>
+<div class="controls"><input id="search" class="search" type="search" placeholder="Cari topik sejarah..."><select id="sort" class="filter"><option value="all">Semua topik</option><option value="early">Awal hingga Abad Pertengahan</option><option value="modern">Zaman Modern</option><option value="war">Perang Dunia</option></select></div>
+<div class="grid" id="topics">
+<details class="topic" data-group="early"><summary><div class="topic-num">KAPITEL 01 · AWAL SEJARAH</div><h3>Die Germanen</h3><p class="teaser">Mengenal masyarakat Germanik, kehidupan sosial, kepercayaan, dan hubungannya dengan Romawi.</p></summary><div class="topic-body">
+<p>Istilah <i>Germanen</i> digunakan oleh penulis Romawi untuk menyebut sejumlah kelompok masyarakat yang tinggal terutama di wilayah Eropa Tengah dan Utara. Mereka bukan satu bangsa dengan pemerintahan tunggal, melainkan terdiri atas berbagai kelompok dengan pemimpin, kebiasaan, dan wilayah masing-masing.</p>
+<h4>Kehidupan masyarakat</h4><p>Kehidupan banyak kelompok Germanik berhubungan dengan pertanian, peternakan, kerajinan, dan perdagangan. Ikatan keluarga serta kelompok masyarakat memiliki peran penting. Pemimpin atau kepala suku dapat memperoleh pengaruh melalui keberhasilan perang, hubungan kesetiaan, dan kemampuan membagikan hasil rampasan.</p>
+<h4>Kepercayaan dan budaya</h4><p>Sebelum penyebaran agama Kristen, berbagai kelompok memiliki tradisi kepercayaan politeistik dan cerita tentang dewa-dewa. Tradisi lisan, puisi, hukum adat, serta benda-benda peninggalan menjadi bagian penting dalam warisan budaya mereka.</p>
+<h4>Hubungan dengan Romawi</h4><p>Hubungan masyarakat Germanik dengan Romawi tidak selalu berupa peperangan. Ada perdagangan, kerja sama militer, perjanjian, migrasi, dan konflik di perbatasan. Kontak yang berlangsung lama ikut memengaruhi perubahan politik dan budaya di Eropa.</p>
+<div class="fact"><b>Hal penting:</b> masyarakat Germanik sangat beragam. Karena itu, tidak tepat menganggap mereka sebagai satu negara atau satu kelompok yang sepenuhnya seragam.</div>
+</div></details>
+<details class="topic" data-group="early"><summary><div class="topic-num">KAPITEL 02 · PERPINDAHAN MASYARAKAT</div><h3>Die Völkerwanderung</h3><p class="teaser">Perpindahan kelompok-kelompok masyarakat dan perubahan besar di Eropa pada akhir zaman kuno.</p></summary><div class="topic-body">
+<p><i>Völkerwanderung</i> berarti perpindahan bangsa-bangsa atau kelompok masyarakat. Istilah ini biasanya merujuk pada berbagai migrasi dan pergerakan kelompok di Eropa, terutama sejak akhir abad ke-4 hingga abad ke-6. Peristiwa ini bukan satu perpindahan tunggal, melainkan rangkaian proses selama beberapa generasi.</p>
+<h4>Penyebab dan pendorong</h4><p>Perpindahan dipengaruhi oleh banyak faktor, antara lain tekanan kelompok lain, perebutan sumber daya, perubahan kondisi politik, kesempatan memperoleh tanah, dan hubungan dengan Kekaisaran Romawi. Kedatangan bangsa Hun ke Eropa turut mendorong pergerakan sejumlah kelompok ke wilayah Romawi.</p>
+<h4>Dampak di Eropa</h4><p>Pergerakan tersebut mengubah susunan kekuasaan. Beberapa kelompok mendirikan kerajaan di bekas wilayah Romawi Barat. Kekuasaan Romawi Barat melemah dan berakhir pada 476 M, sementara kerajaan-kerajaan baru berkembang di Eropa Barat.</p>
+<div class="fact"><b>Hal penting:</b> Völkerwanderung membantu menjelaskan perubahan dari dunia Romawi kuno menuju tatanan kerajaan-kerajaan pada awal Abad Pertengahan.</div>
+</div></details>
+<details class="topic" data-group="early"><summary><div class="topic-num">KAPITEL 03 · DUNIA KUNO</div><h3>Das Römische Reich</h3><p class="teaser">Kekaisaran Romawi dan pengaruhnya terhadap wilayah yang kemudian menjadi bagian dari Jerman.</p></summary><div class="topic-body">
+<p>Kekaisaran Romawi merupakan salah satu kekuatan terbesar di dunia kuno. Wilayah kekuasaannya mencakup kawasan sekitar Laut Tengah dan sebagian Eropa. Di sebelah utara, perbatasan Romawi mencapai wilayah sungai Rhein dan Donau, yang berhubungan langsung dengan masyarakat Germanik.</p>
+<h4>Pemerintahan dan kehidupan</h4><p>Romawi memiliki sistem pemerintahan, hukum, jaringan jalan, kota, perdagangan, dan organisasi militer yang berkembang. Kota-kota seperti Köln (Colonia Claudia Ara Agrippinensium) dan Trier (Augusta Treverorum) memiliki akar sejarah Romawi.</p>
+<h4>Hubungan Romawi dan Germanik</h4><p>Perbatasan Romawi menjadi tempat perdagangan sekaligus konflik. Sebagian orang Germanik bertugas sebagai tentara Romawi atau menjalin hubungan diplomatik. Pertempuran Hutan Teutoburg pada 9 M menjadi salah satu peristiwa penting dalam hubungan Romawi dengan kelompok-kelompok di Germania.</p>
+<div class="fact"><b>Hal penting:</b> warisan Romawi masih terlihat dalam sejarah kota, hukum, infrastruktur, dan kebudayaan Eropa.</div>
+</div></details>
+<details class="topic" data-group="early"><summary><div class="topic-num">KAPITEL 04 · ABAD PERTENGAHAN</div><h3>Das Mittelalter</h3><p class="teaser">Feodalisme, Gereja, kerajaan, kota, dan perkembangan masyarakat Eropa abad pertengahan.</p></summary><div class="topic-body">
+<p>Abad Pertengahan di Eropa umumnya ditempatkan antara akhir dunia Romawi Barat dan awal zaman modern. Dalam periode panjang ini, wilayah berbahasa Jerman mengalami perubahan politik, sosial, ekonomi, dan keagamaan.</p>
+<h4>Sistem feodal</h4><p>Hubungan antara raja, bangsawan, ksatria, dan petani menjadi bagian penting dari tatanan sosial. Kekuasaan sering tersebar di antara banyak penguasa lokal. Bentuk hubungan dan kewajiban feodal berbeda-beda menurut wilayah dan masa.</p>
+<h4>Peran Gereja</h4><p>Gereja memiliki pengaruh besar dalam pendidikan, kebudayaan, kehidupan sehari-hari, serta legitimasi kekuasaan. Biara menjadi pusat pembelajaran dan penyalinan naskah.</p>
+<h4>Kota dan perdagangan</h4><p>Seiring waktu, kota-kota berkembang sebagai pusat perdagangan dan kerajinan. Persekutuan dagang seperti Liga Hansa menghubungkan banyak kota di kawasan Laut Utara dan Laut Baltik.</p>
+<div class="fact"><b>Hal penting:</b> Abad Pertengahan bukan masa yang seragam; perubahan berlangsung berbeda di setiap wilayah.</div>
+</div></details>
+<details class="topic" data-group="early"><summary><div class="topic-num">KAPITEL 05 · TOKOH SEJARAH</div><h3>Karl der Große</h3><p class="teaser">Kaisar Franka yang berpengaruh terhadap perkembangan politik dan budaya Eropa Barat.</p></summary><div class="topic-body">
+<p>Karl der Große atau Charlemagne (sekitar 747/748–814) adalah Raja Franka yang memperluas wilayah kekuasaannya di Eropa Barat. Pada tahun 800, Paus Leo III memahkotainya sebagai Kaisar. Peristiwa tersebut menjadi simbol penting hubungan antara kekuasaan politik dan Gereja di Eropa Barat.</p>
+<h4>Pemerintahan</h4><p>Karl memperkuat administrasi kerajaan melalui pejabat dan utusan kerajaan yang mengawasi pelaksanaan perintah. Ia juga mendorong penyebaran agama Kristen di wilayah yang ditaklukkan, meskipun prosesnya sering berlangsung melalui kekerasan dan paksaan.</p>
+<h4>Renaisans Karoling</h4><p>Pada masa pemerintahannya berkembang pembaruan pendidikan dan budaya yang dikenal sebagai Renaisans Karoling. Sekolah di lingkungan istana dan biara membantu meningkatkan pembelajaran Latin, penyalinan naskah, dan administrasi.</p>
+<h4>Warisan</h4><p>Setelah Karl wafat, wilayah kekuasaannya mengalami pembagian. Kekaisarannya menjadi salah satu rujukan penting dalam perkembangan sejarah politik Eropa, termasuk sejarah Prancis dan Jerman.</p>
+<div class="fact"><b>Hal penting:</b> Karl der Große sering disebut sebagai tokoh penting dalam pembentukan tradisi kekaisaran Eropa Barat.</div>
+</div></details>
+<details class="topic" data-group="modern"><summary><div class="topic-num">KAPITEL 06 · REFORMASI AGAMA</div><h3>Die Reformation</h3><p class="teaser">Martin Luther, kritik terhadap Gereja, dan lahirnya perubahan besar dalam Kekristenan Barat.</p></summary><div class="topic-body">
+<p>Reformasi merupakan gerakan pembaruan keagamaan pada abad ke-16. Salah satu tokoh utamanya adalah Martin Luther, seorang biarawan dan teolog yang mengkritik sejumlah praktik Gereja Katolik, termasuk penjualan indulgensi.</p>
+<h4>Awal gerakan</h4><p>Pada 1517, Luther menyampaikan 95 dalil yang mengkritik praktik indulgensi. Gagasan-gagasannya menyebar luas, antara lain karena perkembangan mesin cetak. Perdebatan kemudian berkembang menjadi konflik teologis dan politik.</p>
+<h4>Perubahan penting</h4><p>Luther menekankan pentingnya iman dan otoritas Kitab Suci. Ia menerjemahkan Alkitab ke dalam bahasa Jerman sehingga membantu memperluas akses masyarakat terhadap teks keagamaan dan memberi pengaruh pada perkembangan bahasa Jerman tertulis.</p>
+<h4>Dampak</h4><p>Reformasi memunculkan berbagai gereja Protestan dan mengubah hubungan antara penguasa, masyarakat, serta lembaga keagamaan. Konflik antara kelompok Katolik dan Protestan turut memengaruhi politik Eropa.</p>
+<div class="fact"><b>Hal penting:</b> Reformasi bukan hanya peristiwa agama; dampaknya juga terasa dalam politik, pendidikan, budaya, dan bahasa.</div>
+</div></details>
+<details class="topic" data-group="modern"><summary><div class="topic-num">KAPITEL 07 · KONFLIK EROPA</div><h3>Der Dreißigjährige Krieg</h3><p class="teaser">Perang 1618–1648 yang menghancurkan banyak wilayah Kekaisaran Romawi Suci.</p></summary><div class="topic-body">
+<p>Perang Tiga Puluh Tahun berlangsung dari 1618 hingga 1648 dan terutama melibatkan wilayah Kekaisaran Romawi Suci. Konflik ini berawal dari ketegangan agama dan politik, kemudian berkembang menjadi perang internasional yang melibatkan kekuatan-kekuatan Eropa.</p>
+<h4>Penyebab</h4><p>Ketegangan antara penguasa Katolik dan Protestan, persaingan antardinasti, serta keinginan negara-negara memperluas pengaruh menjadi faktor penting. Peristiwa Defenestrasi Praha pada 1618 sering dianggap sebagai pemicu perang.</p>
+<h4>Jalannya konflik</h4><p>Perang berkembang melalui beberapa fase dan melibatkan pihak seperti Habsburg, negara-negara Protestan, Denmark, Swedia, dan Prancis. Kepentingan politik semakin menonjol di samping perbedaan agama.</p>
+<h4>Akhir perang</h4><p>Perang diakhiri melalui Perdamaian Westfalen pada 1648. Perjanjian ini mengatur ulang hubungan politik dan keagamaan di Kekaisaran serta memperkuat kedudukan sejumlah penguasa wilayah.</p>
+<div class="fact"><b>Hal penting:</b> perang ini menunjukkan bagaimana konflik agama dapat berkaitan erat dengan perebutan kekuasaan dan kepentingan negara.</div>
+</div></details>
+<details class="topic" data-group="modern"><summary><div class="topic-num">KAPITEL 08 · DINASTI DAN PRUSIA</div><h3>Die Hohenzollern</h3><p class="teaser">Dinasti yang memerintah Brandenburg-Prusia dan berperan dalam penyatuan Jerman.</p></summary><div class="topic-body">
+<p>Hohenzollern adalah keluarga bangsawan yang menjadi salah satu dinasti paling berpengaruh dalam sejarah Jerman. Mereka memerintah wilayah Brandenburg dan kemudian Prusia. Melalui perluasan wilayah, reformasi administrasi, dan penguatan militer, Prusia berkembang menjadi kekuatan besar di Eropa.</p>
+<h4>Brandenburg-Prusia</h4><p>Para penguasa Hohenzollern menggabungkan wilayah-wilayah yang terpisah secara geografis. Pada 1701, Friedrich III dari Brandenburg menjadi Raja di Prusia dengan gelar Friedrich I.</p>
+<h4>Prusia pada abad ke-18 dan ke-19</h4><p>Di bawah Friedrich Wilhelm I dan Friedrich II (Friedrich der Große), Prusia memperkuat birokrasi dan militernya. Pada abad ke-19, Prusia menjadi pemimpin penting dalam proses penyatuan negara-negara Jerman.</p>
+<h4>Peran dalam penyatuan</h4><p>Wilhelm I dari Hohenzollern menjadi Kaisar Jerman setelah penyatuan pada 1871, sedangkan Otto von Bismarck berperan sebagai kanselir dan arsitek politik penyatuan.</p>
+<div class="fact"><b>Hal penting:</b> sejarah dinasti Hohenzollern berkaitan erat dengan naiknya Prusia dan terbentuknya Kekaisaran Jerman pada 1871.</div>
+</div></details>
+<details class="topic" data-group="modern"><summary><div class="topic-num">KAPITEL 09 · GERAKAN REVOLUSI</div><h3>Die Revolution von 1848</h3><p class="teaser">Tuntutan kebebasan, konstitusi, hak warga, dan persatuan nasional Jerman.</p></summary><div class="topic-body">
+<p>Revolusi 1848 merupakan bagian dari gelombang revolusi yang terjadi di berbagai wilayah Eropa. Di negara-negara Konfederasi Jerman, masyarakat menuntut kebebasan pers, pemerintahan konstitusional, partisipasi politik, dan persatuan nasional.</p>
+<h4>Parlemen Frankfurt</h4><p>Tokoh-tokoh liberal dan nasionalis berkumpul di Gereja St. Paul di Frankfurt pada Mei 1848. Parlemen Frankfurt berusaha menyusun konstitusi dan membentuk negara Jerman yang bersatu.</p>
+<h4>Konflik dan kegagalan</h4><p>Para anggota parlemen berbeda pendapat tentang batas wilayah dan bentuk negara. Ketika mahkota kaisar ditawarkan kepada Raja Friedrich Wilhelm IV dari Prusia pada 1849, ia menolaknya. Gerakan revolusi akhirnya gagal mencapai penyatuan.</p>
+<h4>Warisan</h4><p>Meskipun gagal, Revolusi 1848 meninggalkan gagasan penting tentang konstitusi, hak politik, kebebasan, dan nasionalisme yang terus memengaruhi sejarah Jerman.</p>
+<div class="fact"><b>Hal penting:</b> Revolusi 1848 memperlihatkan bahwa persatuan Jerman juga diperjuangkan melalui gerakan masyarakat dan parlemen, bukan hanya perang dan diplomasi.</div>
+</div></details>
+<details class="topic" data-group="modern"><summary><div class="topic-num">KAPITEL 10 · IDE DAN PERUBAHAN</div><h3>Die Aufklärung und die Französische Revolution</h3><p class="teaser">Pencerahan, hak manusia, kebebasan berpikir, dan pengaruh Revolusi Prancis di wilayah Jerman.</p></summary><div class="topic-body">
+<p>Aufklärung atau Zaman Pencerahan adalah gerakan intelektual Eropa pada abad ke-17 dan ke-18. Para pemikirnya menekankan penggunaan akal, pengamatan, ilmu pengetahuan, toleransi, dan kritik terhadap kekuasaan yang tidak terbatas.</p>
+<h4>Gagasan Pencerahan</h4><p>Tokoh seperti Immanuel Kant mendorong manusia untuk menggunakan akalnya sendiri. Gagasan tentang kebebasan berpikir, pendidikan, dan pemerintahan berdasarkan hukum menjadi bagian dari diskusi politik modern.</p>
+<h4>Revolusi Prancis</h4><p>Revolusi Prancis dimulai pada 1789 dan menentang tatanan monarki absolut serta hak istimewa berdasarkan kelahiran. Semboyan kebebasan, kesetaraan, dan persaudaraan menyebarkan gagasan baru ke berbagai wilayah Eropa.</p>
+<h4>Pengaruh di wilayah Jerman</h4><p>Invasi dan reformasi pada era Napoleon mengubah peta politik negara-negara Jerman. Sejumlah wilayah mengalami pembaruan hukum dan administrasi, sementara perlawanan terhadap dominasi Prancis turut mendorong nasionalisme Jerman.</p>
+<div class="fact"><b>Hal penting:</b> Pencerahan menyediakan gagasan, sedangkan Revolusi Prancis menjadi salah satu peristiwa yang menyebarkannya melalui perubahan politik nyata.</div>
+</div></details>
+<details class="topic" data-group="modern"><summary><div class="topic-num">KAPITEL 11 · INDUSTRIALISASI</div><h3>Industrielle Revolution und Karl Marx</h3><p class="teaser">Perubahan produksi, pertumbuhan kota, kelas pekerja, dan kritik Karl Marx terhadap kapitalisme.</p></summary><div class="topic-body">
+<p>Revolusi Industri mengubah cara barang diproduksi. Mesin, pabrik, tenaga uap, pertambangan, dan jaringan kereta api mempercepat produksi serta perdagangan. Di wilayah Jerman, industrialisasi berkembang pesat terutama pada abad ke-19.</p>
+<h4>Dampak sosial dan ekonomi</h4><p>Pertumbuhan industri mendorong urbanisasi, yaitu perpindahan penduduk ke kota. Muncul kelas buruh industri yang bekerja di pabrik dengan kondisi yang sering berat. Pada saat yang sama, pemilik modal dan perusahaan memperoleh peran ekonomi yang semakin besar.</p>
+<h4>Karl Marx</h4><p>Karl Marx (1818–1883), pemikir asal Trier, bersama Friedrich Engels mengembangkan kritik terhadap kapitalisme. Dalam pandangannya, sejarah masyarakat berkaitan dengan konflik antarkelas dan hubungan produksi.</p>
+<h4>Pengaruh pemikiran</h4><p>Karya seperti <i>Manifest der Kommunistischen Partei</i> (1848) dan <i>Das Kapital</i> (jilid pertama terbit 1867) berpengaruh besar terhadap gerakan buruh dan pemikiran politik dunia.</p>
+<div class="fact"><b>Hal penting:</b> Revolusi Industri mengubah kehidupan sehari-hari, sedangkan Marx menawarkan analisis kritis tentang ketimpangan dalam masyarakat industri.</div>
+</div></details>
+<details class="topic" data-group="war"><summary><div class="topic-num">KAPITEL 12 · PERANG DUNIA I</div><h3>Der Erste Weltkrieg</h3><p class="teaser">Perang 1914–1918, kekalahan Jerman, dan berakhirnya monarki.</p></summary><div class="topic-body">
+<p>Perang Dunia I berlangsung dari 1914 hingga 1918 dan melibatkan kekuatan-kekuatan besar dunia. Jerman bergabung dengan Austria-Hongaria dalam Blok Sentral. Perang dipengaruhi oleh nasionalisme, persaingan imperialisme, perlombaan senjata, dan sistem aliansi di Eropa.</p>
+<h4>Perubahan politik</h4><p>Menjelang akhir perang, Jerman menghadapi krisis militer, ekonomi, dan sosial. Revolusi November 1918 menyebabkan Kaisar Wilhelm II turun takhta dan monarki berakhir.</p>
+<h4>Perjanjian Versailles</h4><p>Pada 1919, Perjanjian Versailles menetapkan ketentuan perdamaian bagi Jerman, termasuk kehilangan wilayah, pembatasan militer, pembayaran reparasi, dan ketentuan tanggung jawab perang.</p>
+<h4>Akibat</h4><p>Setelah perang, berdirilah Republik Weimar. Kekalahan dan ketentuan perdamaian menjadi bagian dari situasi politik yang kemudian dimanfaatkan kelompok-kelompok ekstremis.</p>
+<div class="fact"><b>Hal penting:</b> Perang Dunia I mengakhiri Kekaisaran Jerman dan membuka periode republik yang penuh tantangan.</div>
+</div></details>
+<details class="topic" data-group="war"><summary><div class="topic-num">KAPITEL 13 · REPUBLIK WEIMAR DAN NAZI</div><h3>Die Weimarer Republik und der Nationalsozialismus</h3><p class="teaser">Demokrasi pertama Jerman, krisis politik-ekonomi, dan naiknya kediktatoran Nazi.</p></summary><div class="topic-body">
+<p>Republik Weimar berdiri setelah berakhirnya monarki pada 1918 dan konstitusinya mulai berlaku pada 1919. Republik ini memiliki sistem demokrasi parlementer, tetapi menghadapi tantangan besar sejak awal.</p>
+<h4>Tantangan Republik Weimar</h4><p>Jerman mengalami ketidakstabilan politik, pemberontakan, konflik antarkelompok, hiperinflasi pada 1923, serta dampak Depresi Besar sejak 1929. Krisis tersebut melemahkan kepercayaan sebagian masyarakat terhadap demokrasi.</p>
+<h4>Naiknya Partai Nazi</h4><p>Partai Nazi memanfaatkan propaganda, nasionalisme ekstrem, antisemitisme, dan ketidakpuasan sosial. Adolf Hitler diangkat menjadi Kanselir pada 30 Januari 1933. Setelah itu, pemerintahan dengan cepat menghancurkan lembaga demokrasi dan membangun kediktatoran.</p>
+<h4>Kediktatoran dan penganiayaan</h4><p>Rezim Nazi melakukan penindasan terhadap lawan politik dan kelompok yang dianggap musuh. Kebijakan rasis dan antisemitisme negara berujung pada Holocaust, yaitu genosida terhadap orang Yahudi Eropa, serta penganiayaan dan pembunuhan kelompok-kelompok lainnya.</p>
+<div class="fact"><b>Hal penting:</b> Runtuhnya demokrasi Weimar menunjukkan bahaya ekstremisme, propaganda, kekerasan politik, dan pelemahan institusi demokrasi.</div>
+</div></details>
+<details class="topic" data-group="war"><summary><div class="topic-num">KAPITEL 14 · PERANG DUNIA II DAN PEMBAGIAN</div><h3>Der Zweite Weltkrieg und die Teilung Deutschlands</h3><p class="teaser">Perang 1939–1945, kekalahan Nazi, pendudukan Sekutu, dan lahirnya dua negara Jerman.</p></summary><div class="topic-body">
+<p>Perang Dunia II di Eropa dimulai ketika Jerman Nazi menyerang Polandia pada 1 September 1939. Perang tersebut menjadi konflik global yang menyebabkan kehancuran luas dan kejahatan kemanusiaan. Rezim Nazi melakukan perang agresi, pendudukan, serta genosida terhadap orang Yahudi dan kelompok-kelompok lain.</p>
+<h4>Akhir perang</h4><p>Jerman menyerah tanpa syarat pada Mei 1945. Setelah perang, wilayah Jerman dibagi menjadi zona pendudukan yang dikelola Amerika Serikat, Inggris, Prancis, dan Uni Soviet. Berlin juga dibagi menjadi sektor-sektor pendudukan.</p>
+<h4>Terbentuknya dua negara</h4><p>Pada 1949, wilayah pendudukan Barat membentuk Republik Federal Jerman (Jerman Barat/BRD), sedangkan zona Soviet membentuk Republik Demokratik Jerman (Jerman Timur/DDR). Perbedaan sistem politik dan ekonomi mencerminkan ketegangan Perang Dingin.</p>
+<h4>Tembok Berlin dan reunifikasi</h4><p>Tembok Berlin dibangun pada 1961 untuk menghentikan arus perpindahan dari Timur ke Barat. Pada 9 November 1989, perbatasan Berlin dibuka. Jerman kemudian bersatu kembali pada 3 Oktober 1990.</p>
+<div class="fact"><b>Hal penting:</b> Pembagian Jerman merupakan bagian dari konflik Perang Dingin. Reunifikasi 1990 mengakhiri pemisahan negara Jerman secara resmi.</div>
+</div></details>
+</div>
+<section class="timeline" id="linimasa"><div class="kicker">Zeitleiste · Garis waktu</div><h2>Perjalanan dalam lima babak</h2><div class="timeline-list">
+<div class="time-item"><strong>Zaman Kuno</strong><span>Bangsa Germanik dan perbatasan Romawi.</span></div>
+<div class="time-item"><strong>Abad Pertengahan</strong><span>Kekuasaan Franka, Gereja, dan kerajaan-kerajaan.</span></div>
+<div class="time-item"><strong>Abad 16–18</strong><span>Reformasi, perang agama, dan perkembangan Prusia.</span></div>
+<div class="time-item"><strong>Abad 19</strong><span>Revolusi, industrialisasi, dan penyatuan Jerman 1871.</span></div>
+<div class="time-item"><strong>Abad 20</strong><span>Dua perang dunia, pembagian, dan reunifikasi 1990.</span></div>
+</div></section>
+<section class="profile" id="profil"><div class="kicker">Über den Autor</div><h2>Identitas Penulis</h2><div class="profile-grid">
+<div><b>Nama</b><br>Pandu Rio Fernandes</div><div><b>NIM</b><br>25020430058</div>
+<div><b>Kelas</b><br>B</div><div><b>Mata Kuliah</b><br>Deutsche Geschichte</div>
+<div><b>Program Studi</b><br>Pendidikan Bahasa Jerman</div><div><b>Universitas</b><br>Universitas Negeri Yogyakarta</div>
+</div></section>
+</main>
+<footer><strong>DEUTSCHE GESCHICHTE</strong><br>Ein Blick in die Vergangenheit · Melihat kembali perjalanan sejarah<br>Blog pembelajaran · Pandu Rio Fernandes · Kelas B</footer>
+<script>
+const search=document.getElementById('search'),sort=document.getElementById('sort'),cards=[...document.querySelectorAll('.topic')];
+function filterCards(){const q=search.value.toLowerCase().trim(),g=sort.value;cards.forEach(c=>{const matchText=c.innerText.toLowerCase().includes(q),matchGroup=g==='all'||(g==='early'?c.dataset.group==='early':g==='modern'?c.dataset.group==='modern':c.dataset.group==='war');c.style.display=matchText&&matchGroup?'':'none';});}
+search.addEventListener('input',filterCards);sort.addEventListener('change',filterCards);
+</script>
+</body>
+</html>
