@@ -3,205 +3,418 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deutsche Geschichte - Pandu Rio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsche Geschichte | Sejarah Jerman</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#101216;color:#eee;font-family:Georgia,serif;line-height:1.8}
-header{padding:65px 8%;background:linear-gradient(120deg,#101216,#34262a);border-bottom:2px solid #d8b56d}
-header small{color:#d8b56d;letter-spacing:3px}
-h1{font-size:55px;line-height:1.1;margin:15px 0}
-header p{color:#ccc}
-.identity{color:#e2c98e;font:13px Arial}
-main{max-width:950px;margin:35px auto;padding:0 18px}
-.intro,.topic{background:#1b2028;border:1px solid #383e49;border-radius:12px;padding:20px;margin-bottom:16px}
-h2,h3{color:#d8b56d}
-.topic summary{cursor:pointer;color:#f1dfb8;font-size:18px;font-weight:bold}
-.topic p{color:#d1d3d8}
-input{width:100%;padding:14px;background:#1b2028;border:1px solid #555;color:white;border-radius:8px;margin:15px 0}
-footer{text-align:center;padding:30px;color:#aaa;border-top:1px solid #383e49}
+:root {
+  --bg: #111315;
+  --panel: #1c2023;
+  --panel2: #252a2e;
+  --gold: #d7b56d;
+  --text: #f0eee8;
+  --muted: #b9b7af;
+  --red: #a83c3c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.8;
+}
+header {
+  padding: 75px 20px 65px;
+  text-align: center;
+  background: linear-gradient(135deg,#171a1d,#292521,#171a1d);
+  border-bottom: 3px solid var(--gold);
+}
+header .small {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+header h1 {
+  font-size: clamp(35px,7vw,65px);
+  margin: 12px 0;
+  color: var(--gold);
+}
+header p { color: var(--muted); margin: 5px; }
+.author {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #ddd;
+}
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 35px 20px 60px;
+}
+.intro {
+  background: var(--panel);
+  border-left: 4px solid var(--gold);
+  padding: 22px;
+  border-radius: 8px;
+  margin-bottom: 35px;
+}
+h2 {
+  color: var(--gold);
+  font-size: 27px;
+  margin-top: 35px;
+}
+#search {
+  width: 100%;
+  padding: 15px 18px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background: var(--panel);
+  color: white;
+  font-size: 16px;
+  margin: 15px 0 25px;
+}
+.topic {
+  background: var(--panel);
+  border: 1px solid #383d40;
+  border-radius: 9px;
+  margin: 14px 0;
+  overflow: hidden;
+}
+.topic summary {
+  cursor: pointer;
+  padding: 19px 22px;
+  color: var(--gold);
+  font-size: 19px;
+  font-weight: bold;
+  list-style-position: inside;
+}
+.topic summary:hover { background: var(--panel2); }
+.content {
+  padding: 5px 24px 25px;
+  color: var(--text);
+}
+.content h3 {
+  color: var(--gold);
+  font-size: 17px;
+  margin: 22px 0 5px;
+}
+.content p { margin: 8px 0 14px; }
+.content ul { padding-left: 22px; }
+.content li { margin-bottom: 7px; }
+.tag {
+  display: inline-block;
+  background: #3a3020;
+  color: var(--gold);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 3px 4px 3px 0;
+}
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  border-top: 1px solid #444;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { padding: 55px 15px; }
+  .container { padding: 25px 13px; }
+  .topic summary { font-size: 17px; padding: 16px; }
+  .content { padding: 5px 17px 20px; }
+}
 </style>
 </head>
 <body>
+
 <header>
-<small>SEJARAH JERMAN</small>
-<h1>Deutsche<br>Geschichte</h1>
-<p>Perjalanan sejarah Jerman dari masa kuno hingga menjadi negara modern.</p>
-<div class="identity">Pandu Rio Fernandes | NIM 25020430058<br>Kelas B | Pendidikan Bahasa Jerman<br>Universitas Negeri Yogyakarta</div>
+  <div class="small">Geschichte Deutschlands</div>
+  <h1>Deutsche Geschichte</h1>
+  <p>Perjalanan Panjang Sejarah Jerman</p>
+  <p>Dari Bangsa Germanen hingga Penyatuan Kembali Jerman</p>
+  <div class="author">
+    Disusun oleh: Pandu Rio Fernandes<br>
+    NIM: 25020430058 | Kelas B<br>
+    Pendidikan Bahasa Jerman<br>
+    Universitas Negeri Yogyakarta
+  </div>
 </header>
-<main>
+
+<main class="container">
+
 <div class="intro">
-<h2>Selamat Datang!</h2>
-<p>Blog ini membahas 16 topik penting dalam sejarah Jerman. Pembahasan disusun secara kronologis untuk mengenal perkembangan masyarakat, politik, agama, ekonomi, dan kebudayaan Jerman.</p>
-<p>Klik setiap judul untuk membaca penjelasan materi.</p>
+  <h2>Selamat Datang!</h2>
+  <p>
+    Blog ini membahas perkembangan sejarah Jerman dari masa kuno hingga masa modern.
+    Sejarah Jerman tidak terbentuk dalam waktu singkat, melainkan melalui berbagai
+    perubahan politik, sosial, budaya, ekonomi, peperangan, dan perjuangan masyarakat.
+  </p>
+  <p>
+    Melalui 16 materi berikut, pembaca dapat mengenal peristiwa penting, tokoh-tokoh
+    berpengaruh, serta dampak sejarah yang membentuk negara Jerman seperti sekarang.
+    Klik setiap judul untuk membaca materi secara lengkap.
+  </p>
 </div>
 
-<input id="cari" placeholder="Cari materi sejarah Jerman...">
+<h2>Materi Pembelajaran</h2>
+<p style="color:#b9b7af">Gunakan kolom pencarian untuk menemukan topik sejarah tertentu.</p>
+<input id="search" type="text" placeholder="Cari materi sejarah Jerman...">
 
-<details class="topic"><summary>01. Die Germanen</summary>
-<h3>Pengertian</h3>
-<p>Germanen merupakan kelompok masyarakat yang hidup di wilayah Eropa Utara dan Tengah pada zaman kuno. Mereka terdiri atas berbagai suku yang memiliki hubungan bahasa dan kebudayaan, tetapi tidak mempunyai satu pemerintahan bersama.</p>
-<h3>Kehidupan dan Kebudayaan</h3>
-<p>Masyarakat Germanen hidup dari pertanian, peternakan, berburu, dan perdagangan. Mereka memiliki tradisi serta kepercayaan terhadap dewa-dewa seperti Wodan dan Donar.</p>
-<h3>Hubungan dengan Romawi</h3>
-<p>Germanen berinteraksi dengan bangsa Romawi melalui perdagangan dan peperangan. Salah satu peristiwa penting adalah Pertempuran Hutan Teutoburg tahun 9 M, ketika pasukan yang dipimpin Arminius mengalahkan pasukan Romawi.</p>
-</details>
-
-<details class="topic"><summary>02. Die Völkerwanderung</summary>
-<h3>Pengertian</h3>
-<p>Völkerwanderung berarti perpindahan berbagai kelompok bangsa di Eropa, terutama sekitar abad ke-4 sampai ke-6. Peristiwa ini mengubah keadaan politik dan masyarakat Eropa.</p>
-<h3>Penyebab</h3>
-<p>Perpindahan terjadi karena tekanan kelompok Hun, kebutuhan mencari wilayah baru, konflik antarsuku, serta melemahnya Kekaisaran Romawi.</p>
-<h3>Dampak</h3>
-<p>Kelompok Goth, Vandal, Frank, dan Lombard berpindah ke berbagai wilayah dan membangun kerajaan baru. Peristiwa ini ikut mempercepat berakhirnya Kekaisaran Romawi Barat pada tahun 476.</p>
-</details>
-
-<details class="topic"><summary>03. Das Römische Reich</summary>
-<h3>Pengertian</h3>
-<p>Kekaisaran Romawi merupakan salah satu kekuatan besar dunia kuno yang menguasai wilayah luas di sekitar Laut Mediterania.</p>
-<h3>Romawi di Wilayah Jerman</h3>
-<p>Romawi menguasai beberapa wilayah yang sekarang menjadi bagian dari Jerman, terutama daerah di sebelah barat Sungai Rhein dan selatan Sungai Donau. Mereka membangun jalan, benteng, kota, dan pusat perdagangan.</p>
-<h3>Warisan Romawi</h3>
-<p>Pengaruh Romawi terlihat dalam hukum, infrastruktur, perdagangan, bahasa Latin, dan penyebaran agama Kristen di Eropa.</p>
-</details>
-
-<details class="topic"><summary>04. Das Mittelalter</summary>
-<h3>Pengertian</h3>
-<p>Abad Pertengahan merupakan periode sejarah Eropa yang berlangsung kira-kira dari abad ke-5 hingga akhir abad ke-15.</p>
-<h3>Kehidupan Masyarakat</h3>
-<p>Masyarakat hidup dalam sistem feodal yang melibatkan raja, bangsawan, ksatria, gereja, dan petani. Gereja mempunyai pengaruh besar dalam kehidupan sosial dan pendidikan.</p>
-<h3>Perdagangan</h3>
-<p>Kota-kota berkembang menjadi pusat kerajinan dan perdagangan. Liga Hansa menjadi jaringan perdagangan penting di kawasan Laut Baltik dan Laut Utara.</p>
-</details>
-
-<details class="topic"><summary>05. Karl der Große</summary>
-<h3>Tokoh Karl der Große</h3>
-<p>Karl der Große atau Charlemagne merupakan Raja bangsa Frank yang dinobatkan sebagai Kaisar pada tahun 800 oleh Paus Leo III.</p>
-<h3>Pemerintahan</h3>
-<p>Ia memperluas wilayah kekuasaan Frank, memperkuat pemerintahan, dan mendukung penyebaran agama Kristen.</p>
-<h3>Perkembangan Pendidikan</h3>
-<p>Pada masa pemerintahannya, pendidikan dan kebudayaan berkembang melalui sekolah, penyalinan buku, serta pembelajaran bahasa Latin. Kekaisarannya kemudian terbagi melalui Perjanjian Verdun tahun 843.</p>
-</details>
-
-<details class="topic"><summary>06. Die Reformation – Martin Luther</summary>
-<h3>Pengertian Reformasi</h3>
-<p>Reformasi merupakan gerakan pembaruan agama Kristen di Eropa pada abad ke-16. Martin Luther menjadi tokoh penting dalam gerakan ini.</p>
-<h3>95 Tesis</h3>
-<p>Pada tahun 1517, Luther menyampaikan 95 tesis yang mengkritik praktik penjualan indulgensi. Ia menekankan pentingnya iman dan Kitab Suci.</p>
-<h3>Dampak</h3>
-<p>Gagasan Luther menyebar melalui perkembangan mesin cetak. Reformasi mendorong munculnya berbagai gereja Protestan dan membawa perubahan dalam kehidupan agama, politik, pendidikan, serta kebudayaan.</p>
-</details>
-
-<details class="topic"><summary>07. Der Dreißigjährige Krieg und der Westfälische Frieden</summary>
-<h3>Perang Tiga Puluh Tahun</h3>
-<p>Perang berlangsung dari tahun 1618 sampai 1648 dan terutama terjadi di wilayah Kekaisaran Romawi Suci.</p>
-<h3>Penyebab</h3>
-<p>Konflik berawal dari ketegangan antara kelompok Katolik dan Protestan, kemudian berkembang menjadi persaingan politik dan kekuasaan antarnegeri Eropa.</p>
-<h3>Perdamaian Westfalen</h3>
-<p>Perjanjian Westfalen tahun 1648 mengakhiri perang dan mengatur kembali hubungan politik serta keagamaan di wilayah Kekaisaran. Perang meninggalkan kerusakan besar di banyak wilayah Jerman.</p>
-</details>
-
-<details class="topic"><summary>08. Absolutismus und der Aufstieg Preußens</summary>
-<h3>Absolutisme</h3>
-<p>Absolutisme merupakan sistem pemerintahan ketika kekuasaan politik terpusat pada seorang raja. Sistem ini berkembang di Eropa pada abad ke-17 dan ke-18.</p>
-<h3>Kebangkitan Prusia</h3>
-<p>Prusia berkembang menjadi kekuatan penting melalui pemerintahan yang terorganisasi, sistem pajak, birokrasi, dan tentara yang kuat.</p>
-<h3>Friedrich der Große</h3>
-<p>Friedrich II atau Friedrich der Große memperluas pengaruh Prusia dan melakukan sejumlah reformasi. Prusia kemudian menjadi kekuatan utama dalam proses penyatuan Jerman.</p>
-</details>
-
-<details class="topic"><summary>09. Die Revolution von 1848 und Otto von Bismarck</summary>
-<h3>Revolusi 1848</h3>
-<p>Revolusi 1848 terjadi di berbagai wilayah Jerman. Masyarakat menuntut kebebasan pers, hak politik, konstitusi, dan persatuan nasional.</p>
-<h3>Parlemen Frankfurt</h3>
-<p>Pada tahun 1848, perwakilan negara-negara Jerman berkumpul di Parlemen Frankfurt untuk membahas pembentukan negara bersatu. Namun, usaha tersebut gagal karena perbedaan pendapat dan penolakan penguasa.</p>
-<h3>Otto von Bismarck</h3>
-<p>Bismarck menjadi Menteri-Presiden Prusia pada tahun 1862. Melalui diplomasi dan peperangan, ia memperkuat Prusia. Penyatuan Jerman akhirnya diproklamasikan pada 18 Januari 1871 di Versailles.</p>
-</details>
-
-<details class="topic"><summary>10. Aufklärung und Französische Revolution</summary>
-<h3>Aufklärung</h3>
-<p>Aufklärung atau Pencerahan merupakan gerakan pemikiran abad ke-17 dan ke-18 yang menekankan akal, ilmu pengetahuan, pendidikan, dan kebebasan berpikir.</p>
-<h3>Tokoh Pencerahan</h3>
-<p>Immanuel Kant merupakan salah satu tokoh penting dari wilayah Jerman. Ia mendorong manusia untuk menggunakan akalnya secara mandiri dan berpikir kritis.</p>
-<h3>Revolusi Prancis</h3>
-<p>Revolusi Prancis dimulai pada tahun 1789 dengan tuntutan perubahan politik dan sosial. Semboyan liberté, égalité, fraternité berarti kebebasan, persamaan, dan persaudaraan. Gagasan tersebut memengaruhi perkembangan politik Eropa, termasuk wilayah Jerman.</p>
-</details>
-
-<details class="topic"><summary>11. Industrielle Revolution und Karl Marx</summary>
-<h3>Revolusi Industri</h3>
-<p>Revolusi Industri mengubah proses produksi dari pekerjaan manual menjadi penggunaan mesin dan pabrik. Industrialisasi berkembang pesat di wilayah Jerman sejak abad ke-19.</p>
-<h3>Perubahan Masyarakat</h3>
-<p>Industri besi, batu bara, dan kereta api mendorong pertumbuhan ekonomi serta urbanisasi. Namun, banyak buruh menghadapi upah rendah dan jam kerja panjang.</p>
-<h3>Karl Marx</h3>
-<p>Karl Marx bersama Friedrich Engels mengkritik kapitalisme dan ketimpangan kelas. Karya mereka, termasuk Manifest der Kommunistischen Partei tahun 1848, memengaruhi gerakan buruh dan politik dunia.</p>
-</details>
-
-<details class="topic"><summary>12. Der Erste Weltkrieg</summary>
-<h3>Penyebab</h3>
-<p>Perang Dunia I berlangsung pada tahun 1914–1918. Penyebabnya meliputi persaingan imperialisme, nasionalisme, perlombaan senjata, dan sistem aliansi antarnegara Eropa.</p>
-<h3>Peran Jerman</h3>
-<p>Kekaisaran Jerman menjadi salah satu kekuatan utama Blok Sentral. Perang berakhir dengan kekalahan Jerman pada tahun 1918.</p>
-<h3>Akibat</h3>
-<p>Kaisar Wilhelm II turun takhta. Perjanjian Versailles tahun 1919 menetapkan pembatasan militer, kehilangan wilayah, dan kewajiban reparasi bagi Jerman. Republik Weimar kemudian terbentuk.</p>
-</details>
-
-<details class="topic"><summary>13. Die Weimarer Republik und der Nationalsozialismus</summary>
-<h3>Republik Weimar</h3>
-<p>Republik Weimar merupakan sistem pemerintahan demokrasi Jerman yang berlangsung dari tahun 1919 hingga 1933. Republik ini menghadapi ketidakstabilan politik dan krisis ekonomi.</p>
-<h3>Naiknya Nazi</h3>
-<p>Partai Nazi yang dipimpin Adolf Hitler memanfaatkan ketidakpuasan masyarakat dan propaganda. Hitler diangkat menjadi Kanselir pada Januari 1933, kemudian menghancurkan sistem demokrasi.</p>
-<h3>Kejahatan Rezim Nazi</h3>
-<p>Rezim Nazi melakukan penganiayaan sistematis terhadap orang Yahudi dan kelompok lainnya. Holocaust merupakan genosida terhadap enam juta orang Yahudi Eropa dan menjadi salah satu tragedi terbesar dalam sejarah.</p>
-</details>
-
-<details class="topic"><summary>14. Der Zweite Weltkrieg und die Teilung Deutschlands</summary>
-<h3>Perang Dunia II</h3>
-<p>Perang Dunia II di Eropa dimulai ketika Jerman menyerang Polandia pada 1 September 1939. Perang berakhir di Eropa pada Mei 1945 setelah kekalahan Jerman.</p>
-<h3>Pembagian Jerman</h3>
-<p>Setelah perang, wilayah Jerman dibagi menjadi empat zona pendudukan yang dikelola Amerika Serikat, Inggris, Prancis, dan Uni Soviet.</p>
-<h3>Terbentuknya Dua Negara</h3>
-<p>Pada tahun 1949, wilayah Barat membentuk Republik Federal Jerman (BRD), sedangkan wilayah Soviet membentuk Republik Demokratik Jerman (DDR). Pembagian ini mencerminkan persaingan antara blok Barat dan blok Timur.</p>
-</details>
-
-<details class="topic"><summary>15. Die Zeiten des Kalten Kriegs</summary>
-<h3>Pengertian Perang Dingin</h3>
-<p>Perang Dingin merupakan persaingan politik, ideologi, ekonomi, dan militer antara Amerika Serikat dan Uni Soviet setelah Perang Dunia II. Periode ini berlangsung sekitar tahun 1947 hingga 1991.</p>
-<h3>Pembagian Jerman</h3>
-<p>Jerman Barat (BRD) berada dalam pengaruh blok Barat dan menerapkan sistem demokrasi parlementer serta ekonomi pasar sosial. Jerman Timur (DDR) berada dalam pengaruh Uni Soviet dan menerapkan sistem sosialis dengan pemerintahan satu partai.</p>
-<h3>Tembok Berlin</h3>
-<p>Pada 13 Agustus 1961, pemerintah Jerman Timur mulai membangun Tembok Berlin untuk menghentikan perpindahan penduduk ke Jerman Barat. Tembok tersebut memisahkan keluarga dan masyarakat selama puluhan tahun.</p>
-<h3>Berakhirnya Perang Dingin</h3>
-<p>Perubahan politik di Uni Soviet dan Eropa Timur pada akhir 1980-an memperlemah pemerintahan komunis. Pada 9 November 1989, Tembok Berlin dibuka. Peristiwa ini menjadi langkah penting menuju penyatuan Jerman.</p>
-</details>
-
-<details class="topic"><summary>16. Die Wiedervereinigung</summary>
-<h3>Pengertian</h3>
-<p>Wiedervereinigung berarti penyatuan kembali Jerman Barat (BRD) dan Jerman Timur (DDR) menjadi satu negara. Peristiwa ini menjadi salah satu momen penting dalam sejarah Jerman modern.</p>
-<h3>Proses Penyatuan</h3>
-<p>Setelah Tembok Berlin dibuka pada 9 November 1989, masyarakat Jerman Timur semakin bebas melakukan perjalanan. Demonstrasi damai dan tuntutan reformasi mendorong perubahan politik di Jerman Timur.</p>
-<h3>Penyatuan Tahun 1990</h3>
-<p>Setelah melalui perundingan politik dan internasional, Jerman bersatu kembali pada 3 Oktober 1990. Tanggal tersebut diperingati sebagai Tag der Deutschen Einheit atau Hari Persatuan Jerman.</p>
-<h3>Dampak Reunifikasi</h3>
-<p>Penyatuan membawa tantangan ekonomi dan sosial, termasuk perbedaan kesejahteraan, lapangan kerja, dan infrastruktur antara wilayah Timur dan Barat. Proses integrasi masyarakat berlangsung selama bertahun-tahun.</p>
-</details>
+<div id="materi"></div>
 
 </main>
+
 <footer>
-Deutsche Geschichte<br>
-Pandu Rio Fernandes · NIM 25020430058<br>
-Pendidikan Bahasa Jerman · Universitas Negeri Yogyakarta
+  <p>Deutsche Geschichte – Pendidikan Bahasa Jerman</p>
+  <p>Universitas Negeri Yogyakarta | Kelas B</p>
+  <p>Belajar sejarah untuk memahami masa lalu dan masa kini.</p>
 </footer>
 
 <script>
-const input=document.getElementById("cari");
-const items=document.querySelectorAll(".topic");
-input.addEventListener("input",function(){
- let q=this.value.toLowerCase();
- items.forEach(item=>{
- item.style.display=item.innerText.toLowerCase().includes(q)?"":"none";
- });
+const topics = [
+
+{
+title:"1. Die Germanen (Bangsa Germanik)",
+tags:"Germanen, bangsa Germanik, Romawi, sejarah kuno",
+intro:"Bangsa Germanik merupakan kelompok masyarakat yang pada masa kuno tinggal di wilayah Eropa Utara dan Tengah. Mereka menjadi salah satu kelompok penting dalam sejarah awal Eropa dan memiliki pengaruh besar terhadap perkembangan wilayah yang kemudian menjadi Jerman.",
+background:"Istilah Germanen digunakan oleh bangsa Romawi untuk menyebut berbagai kelompok masyarakat yang tinggal di sebelah utara dan timur wilayah kekuasaan Romawi. Bangsa Germanik sebenarnya bukan satu negara atau satu kelompok yang sepenuhnya bersatu. Mereka terdiri atas banyak suku, seperti Saxon, Frank, Goth, Alamanni, dan Suebi. Setiap kelompok memiliki pemimpin, wilayah, kebiasaan, dan tradisi masing-masing.",
+development:"Kehidupan masyarakat Germanik pada umumnya berhubungan erat dengan pertanian, peternakan, berburu, dan perdagangan. Mereka hidup dalam komunitas yang dipimpin oleh kepala suku atau pemimpin perang. Hubungan kekeluargaan dan kesetiaan kepada kelompok memiliki peranan penting. Mereka juga memiliki kepercayaan tradisional yang berkaitan dengan banyak dewa dan kekuatan alam. Seiring waktu, sebagian masyarakat Germanik melakukan kontak dengan Kekaisaran Romawi melalui perdagangan, diplomasi, konflik, dan perekrutan tentara.",
+figures:"Salah satu tokoh yang sering dibahas adalah Arminius, pemimpin Cherusci yang dikenal karena perannya dalam pertempuran Hutan Teutoburg pada tahun 9 M. Dalam pertempuran tersebut, pasukan Romawi mengalami kekalahan besar dari kelompok-kelompok Germanik. Peristiwa ini menjadi salah satu simbol penting perlawanan masyarakat Germanik terhadap ekspansi Romawi.",
+impact:"Bangsa Germanik memberikan pengaruh besar terhadap perkembangan Eropa. Setelah Kekaisaran Romawi Barat mengalami keruntuhan pada abad ke-5, berbagai kerajaan yang didirikan oleh kelompok Germanik berkembang di wilayah bekas kekuasaan Romawi. Bahasa, tradisi, hukum, dan struktur politik mereka ikut membentuk masyarakat Eropa pada abad-abad berikutnya. Oleh karena itu, bangsa Germanik menjadi bagian penting dalam memahami akar sejarah Jerman dan Eropa.",
+conclusion:"Bangsa Germanik bukanlah negara Jerman modern, tetapi kelompok-kelompok masyarakat kuno yang memiliki pengaruh besar terhadap pembentukan sejarah Eropa. Warisan mereka menjadi salah satu dasar perkembangan masyarakat di wilayah Jerman."
+},
+
+{
+title:"2. Die Völkerwanderung (Migrasi Bangsa-Bangsa)",
+tags:"Völkerwanderung, migrasi, Goth, Hunnen, Romawi",
+intro:"Völkerwanderung adalah istilah untuk menggambarkan perpindahan berbagai kelompok masyarakat di Eropa pada akhir zaman kuno hingga awal abad pertengahan. Peristiwa ini mengubah peta politik Eropa dan turut mempercepat perubahan Kekaisaran Romawi Barat.",
+background:"Perpindahan penduduk terjadi karena berbagai faktor, antara lain tekanan dari kelompok lain, kebutuhan mencari lahan baru, perubahan kondisi politik, dan kesempatan memperoleh wilayah yang lebih baik. Kedatangan bangsa Hun dari wilayah Asia ke Eropa pada abad ke-4 turut mendorong perpindahan sejumlah kelompok Germanik. Tekanan tersebut membuat beberapa kelompok bergerak menuju wilayah yang sebelumnya berada di bawah pengaruh Romawi.",
+development:"Berbagai kelompok seperti Visigoth, Ostrogoth, Vandal, Frank, dan Lombard berpindah ke wilayah-wilayah baru. Sebagian memasuki wilayah Kekaisaran Romawi sebagai sekutu atau tentara bayaran, sedangkan sebagian lainnya terlibat dalam peperangan. Pada tahun 410 M, kelompok Visigoth di bawah Alaric memasuki dan menjarah Roma. Peristiwa tersebut mengguncang dunia Romawi karena Roma memiliki kedudukan simbolis yang sangat penting.",
+figures:"Tokoh penting dalam masa ini antara lain Alaric, pemimpin Visigoth; Attila, pemimpin Hun; dan berbagai pemimpin kerajaan Germanik lainnya. Peran mereka menunjukkan bahwa perpindahan bangsa-bangsa tidak hanya berupa perpindahan penduduk, tetapi juga melibatkan perebutan kekuasaan dan pembentukan kerajaan baru.",
+impact:"Pada tahun 476 M, kekuasaan kaisar Romawi Barat berakhir setelah Romulus Augustulus digulingkan. Tahun ini sering digunakan sebagai penanda berakhirnya Kekaisaran Romawi Barat, meskipun proses perubahannya berlangsung secara bertahap. Kerajaan-kerajaan baru kemudian berkembang di bekas wilayah Romawi. Perpindahan tersebut membawa perubahan dalam bahasa, budaya, pemerintahan, dan struktur masyarakat Eropa.",
+conclusion:"Völkerwanderung menjadi salah satu peristiwa penting yang menghubungkan zaman kuno dengan abad pertengahan. Peristiwa ini membantu menjelaskan bagaimana kerajaan-kerajaan baru muncul dan bagaimana masyarakat Eropa mengalami perubahan besar."
+},
+
+{
+title:"3. Das Römische Reich (Kekaisaran Romawi)",
+tags:"Römisches Reich, Romawi, Germania, Limes, sejarah kuno",
+intro:"Kekaisaran Romawi merupakan salah satu kekuatan politik dan militer terbesar dalam sejarah Eropa. Walaupun pusat kekuasaannya berada di Roma, pengaruhnya menjangkau wilayah yang kemudian menjadi bagian dari Jerman.",
+background:"Kekaisaran Romawi berkembang dari Republik Romawi dan memasuki masa kekaisaran pada abad pertama sebelum Masehi. Di bawah para kaisar, Romawi memperluas wilayahnya melalui penaklukan militer, perjanjian, dan pembentukan provinsi. Wilayah Romawi di Eropa Tengah berbatasan dengan berbagai kelompok Germanik yang tinggal di luar perbatasan kekaisaran.",
+development:"Bangsa Romawi berusaha memperluas kekuasaan ke wilayah Germania. Namun, perlawanan kelompok Germanik, termasuk kemenangan Arminius dalam pertempuran Hutan Teutoburg pada tahun 9 M, membuat Romawi tidak berhasil menguasai seluruh wilayah Germania. Meskipun demikian, Romawi tetap menguasai wilayah di sebelah barat dan selatan daerah yang sekarang menjadi Jerman. Mereka membangun kota, jalan, benteng, pusat perdagangan, serta perbatasan pertahanan yang dikenal sebagai Limes.",
+figures:"Julius Caesar berperan dalam perluasan kekuasaan Romawi sebelum masa kekaisaran. Kaisar Augustus memerintah ketika Romawi berusaha memperluas pengaruhnya ke Germania. Arminius menjadi tokoh penting dari pihak Germanik karena memimpin perlawanan terhadap pasukan Romawi.",
+impact:"Pengaruh Romawi masih dapat ditemukan dalam peninggalan sejarah di wilayah Jerman, seperti reruntuhan bangunan, jalan kuno, benteng, dan benda-benda arkeologis. Kota-kota seperti Trier memiliki peninggalan arsitektur Romawi yang terkenal. Selain itu, perdagangan dan hubungan budaya dengan Romawi ikut memengaruhi perkembangan masyarakat di wilayah Eropa Tengah.",
+conclusion:"Walaupun Romawi tidak berhasil menguasai seluruh wilayah Germania, hubungan antara Romawi dan masyarakat Germanik memiliki pengaruh besar terhadap perkembangan sejarah wilayah Jerman."
+},
+
+{
+title:"4. Das Mittelalter (Abad Pertengahan)",
+tags:"Mittelalter, abad pertengahan, Kekaisaran Romawi Suci, feodalisme",
+intro:"Abad Pertengahan merupakan periode panjang dalam sejarah Eropa yang berlangsung kira-kira dari abad ke-5 hingga akhir abad ke-15. Pada masa ini, wilayah Jerman mengalami perkembangan kerajaan, penyebaran agama Kristen, pertumbuhan kota, dan perubahan sistem pemerintahan.",
+background:"Setelah berakhirnya Kekaisaran Romawi Barat, berbagai kerajaan Germanik berkembang di Eropa. Salah satu kerajaan yang memiliki pengaruh besar adalah Kerajaan Franka. Kerajaan ini berhasil menyatukan banyak wilayah di Eropa Barat dan Tengah. Pada masa berikutnya, wilayah Franka menjadi dasar bagi perkembangan politik di kawasan yang kemudian dikenal sebagai Jerman dan Prancis.",
+development:"Masyarakat abad pertengahan memiliki struktur sosial yang dipengaruhi sistem feodalisme. Raja memberikan tanah atau hak tertentu kepada para bangsawan sebagai imbalan atas kesetiaan dan pelayanan. Para bangsawan kemudian memiliki pengaruh besar terhadap kehidupan politik dan ekonomi. Gereja Katolik juga menjadi lembaga yang sangat berpengaruh dalam pendidikan, kebudayaan, dan pemerintahan. Kota-kota mulai berkembang sebagai pusat perdagangan dan kerajinan.",
+figures:"Tokoh penting pada periode ini antara lain Charlemagne atau Karl der Große, yang membangun kekuasaan Franka yang luas. Pada tahun 800 M, ia dimahkotai sebagai Kaisar oleh Paus Leo III. Tokoh lain adalah Otto I, yang pada tahun 962 dimahkotai sebagai kaisar dan sering dikaitkan dengan pembentukan Kekaisaran Romawi Suci.",
+impact:"Abad Pertengahan membentuk banyak lembaga dan tradisi yang memengaruhi sejarah Jerman. Kekuasaan para pangeran, kedudukan gereja, perkembangan kota, dan perdagangan menjadi unsur penting dalam kehidupan masyarakat. Banyak kota bersejarah dan bangunan gereja di Jerman berasal dari periode ini.",
+conclusion:"Abad Pertengahan merupakan masa pembentukan struktur politik, agama, dan sosial yang sangat berpengaruh terhadap perjalanan sejarah Jerman selanjutnya."
+},
+
+{
+title:"5. Karl der Große (Charlemagne)",
+tags:"Karl der Große, Charlemagne, Franka, Kekaisaran",
+intro:"Karl der Große atau Charlemagne merupakan salah satu penguasa paling berpengaruh dalam sejarah Eropa abad pertengahan. Ia dikenal karena berhasil memperluas Kerajaan Franka dan memperkuat pengaruh agama Kristen di wilayah Eropa Barat dan Tengah.",
+background:"Karl der Große lahir pada sekitar tahun 742 M dan berasal dari Dinasti Karoling. Ia menjadi Raja Franka pada tahun 768 M setelah kematian ayahnya, Pippin III. Pada masa itu, wilayah Eropa terdiri atas berbagai kerajaan dan kelompok masyarakat yang memiliki kekuasaan masing-masing. Karl berusaha memperluas wilayah dan memperkuat pemerintahan Franka.",
+development:"Selama pemerintahannya, Karl melakukan berbagai ekspedisi militer ke wilayah Saxon, Italia, dan daerah lainnya. Penaklukan wilayah Saxon berlangsung dalam waktu panjang dan disertai proses penyebaran agama Kristen. Selain memperluas wilayah, Karl memperbaiki administrasi kerajaan, mengembangkan pendidikan, serta mendorong penyalinan dan pembelajaran naskah-naskah kuno. Periode kebangkitan pendidikan dan kebudayaan pada masa pemerintahannya dikenal sebagai Karolingische Renaissance atau Renaisans Karoling.",
+figures:"Tokoh utama dalam materi ini adalah Karl der Große sendiri. Ia bekerja sama dengan para pejabat kerajaan, pemimpin gereja, dan para cendekiawan. Salah satu tokoh intelektual terkenal pada masa pemerintahannya adalah Alcuin dari York, yang berperan dalam pengembangan pendidikan di lingkungan istana.",
+impact:"Pada tanggal 25 Desember 800 M, Paus Leo III memahkotai Karl sebagai Kaisar di Roma. Penobatan ini memperkuat hubungan antara kekuasaan politik dan Gereja Katolik. Kekuasaan Karl menjadi dasar penting bagi perkembangan politik Eropa Barat dan tradisi kekaisaran di Eropa Tengah. Ia kemudian dikenang sebagai tokoh besar dalam sejarah Prancis dan Jerman.",
+conclusion:"Karl der Große memiliki peran penting dalam pembentukan sejarah Eropa. Melalui perluasan wilayah, reformasi pemerintahan, dan dukungan terhadap pendidikan, ia meninggalkan warisan yang bertahan lama."
+},
+
+{
+title:"6. Die Reformation – Martin Luther (Reformasi)",
+tags:"Reformation, Martin Luther, gereja, agama Kristen",
+intro:"Reformasi merupakan gerakan pembaruan keagamaan yang dimulai pada abad ke-16. Gerakan ini mengubah kehidupan agama dan politik di Eropa serta memiliki pengaruh sangat besar terhadap wilayah Jerman.",
+background:"Sebelum Reformasi, Gereja Katolik memiliki pengaruh besar dalam kehidupan masyarakat Eropa. Namun, muncul kritik terhadap sejumlah praktik gereja, termasuk penjualan indulgensi yang dianggap bermasalah. Indulgensi berkaitan dengan pengurangan hukuman sementara akibat dosa dalam ajaran Katolik, tetapi praktik penjualannya menimbulkan kontroversi dan kritik.",
+development:"Pada tahun 1517, Martin Luther menerbitkan 95 Tesis yang berisi kritik terhadap praktik indulgensi. Peristiwa ini secara tradisional dianggap sebagai awal Reformasi. Luther menekankan pentingnya iman dan Alkitab dalam kehidupan beragama. Gagasan-gagasannya menyebar dengan cepat berkat perkembangan mesin cetak. Konflik antara pendukung Reformasi dan Gereja Katolik kemudian berkembang menjadi perubahan besar dalam kehidupan keagamaan di berbagai wilayah Eropa.",
+figures:"Martin Luther merupakan tokoh utama Reformasi. Ia adalah seorang biarawan dan profesor teologi yang berasal dari wilayah Kekaisaran Romawi Suci. Tokoh lain yang berpengaruh adalah Philipp Melanchthon, yang membantu mengembangkan pendidikan dan pemikiran teologi Protestan. Para penguasa wilayah juga memiliki peran penting karena sebagian mendukung Reformasi.",
+impact:"Reformasi menyebabkan munculnya berbagai gereja Protestan dan perubahan hubungan antara agama dengan kekuasaan politik. Luther juga menerjemahkan Alkitab ke dalam bahasa Jerman, sehingga membantu perkembangan bahasa Jerman tertulis. Namun, perbedaan agama turut menimbulkan konflik politik dan peperangan di Eropa.",
+conclusion:"Reformasi Martin Luther menjadi salah satu titik perubahan terbesar dalam sejarah Jerman. Pengaruhnya tidak hanya terlihat dalam bidang agama, tetapi juga dalam pendidikan, bahasa, budaya, dan politik."
+},
+
+{
+title:"7. Der Dreißigjährige Krieg und der Westfälische Frieden",
+tags:"Dreißigjähriger Krieg, Perang Tiga Puluh Tahun, Westfalia",
+intro:"Perang Tiga Puluh Tahun berlangsung dari tahun 1618 hingga 1648 dan menjadi salah satu konflik paling merusak dalam sejarah Eropa Tengah. Wilayah Kekaisaran Romawi Suci, yang mencakup banyak wilayah Jerman, menjadi pusat utama peperangan.",
+background:"Sebelum perang terjadi, wilayah Kekaisaran Romawi Suci mengalami ketegangan antara penguasa Katolik dan Protestan. Perbedaan agama bercampur dengan persaingan politik antara para pangeran dan penguasa Eropa. Ketegangan semakin meningkat karena adanya perebutan pengaruh dan kekuasaan di dalam kekaisaran.",
+development:"Perang dimulai pada tahun 1618 melalui peristiwa yang dikenal sebagai Defenestrasi Praha, ketika sejumlah pejabat kekaisaran dilempar keluar dari jendela kastil di Praha oleh pihak pemberontak Protestan. Konflik kemudian meluas dan melibatkan berbagai kekuatan Eropa, termasuk Austria, Spanyol, Swedia, Prancis, dan sejumlah negara bagian Kekaisaran Romawi Suci. Seiring berjalannya waktu, perang tidak lagi hanya berhubungan dengan agama, tetapi juga kepentingan politik dan wilayah.",
+figures:"Tokoh yang berperan dalam konflik ini antara lain Ferdinand II dari Habsburg, Raja Gustavus Adolphus dari Swedia, dan Kardinal Richelieu dari Prancis. Mereka mewakili kepentingan politik dan militer yang berbeda selama perang berlangsung.",
+impact:"Perang berakhir melalui perjanjian perdamaian yang dikenal sebagai Perdamaian Westfalia pada tahun 1648. Perjanjian ini mengatur kembali hubungan politik dan keagamaan di Eropa serta memperkuat kedudukan sejumlah penguasa wilayah. Banyak daerah di Jerman mengalami kehancuran ekonomi dan penurunan jumlah penduduk akibat peperangan, kelaparan, dan penyakit.",
+conclusion:"Perang Tiga Puluh Tahun menunjukkan bagaimana konflik agama dan perebutan kekuasaan dapat menyebabkan kehancuran besar. Perdamaian Westfalia menjadi tonggak penting dalam perkembangan hubungan politik di Eropa."
+},
+
+{
+title:"8. Absolutismus und der Aufstieg Preußens",
+tags:"Absolutismus, Preußen, Prusia, Friedrich der Große",
+intro:"Absolutisme merupakan sistem pemerintahan ketika kekuasaan politik terpusat pada seorang raja atau penguasa. Pada abad ke-17 dan ke-18, Prusia berkembang menjadi salah satu kekuatan penting di Eropa melalui pemerintahan yang terorganisasi dan militer yang kuat.",
+background:"Setelah Perang Tiga Puluh Tahun, wilayah-wilayah di Jerman masih terpecah menjadi banyak negara bagian. Salah satu wilayah yang semakin kuat adalah Brandenburg-Prusia. Para penguasanya berusaha memperkuat administrasi, ekonomi, dan militer untuk meningkatkan kedudukan politik mereka.",
+development:"Pada masa Friedrich Wilhelm, yang dikenal sebagai Great Elector, Brandenburg-Prusia mulai memperkuat pemerintahan dan militernya. Perkembangan tersebut berlanjut ketika Prusia menjadi kerajaan pada tahun 1701 di bawah Friedrich I. Pada abad ke-18, Friedrich II atau Friedrich der Große memperluas wilayah Prusia melalui sejumlah peperangan, termasuk Perang Silesia. Ia juga mendorong reformasi administrasi, pendidikan, dan pertanian.",
+figures:"Tokoh penting dalam perkembangan Prusia adalah Friedrich Wilhelm, Friedrich I, dan Friedrich II. Friedrich II dikenal sebagai penguasa yang memiliki minat terhadap filsafat, seni, dan ilmu pengetahuan. Ia sering dikaitkan dengan gagasan enlightened absolutism atau absolutisme yang dipengaruhi pemikiran Pencerahan.",
+impact:"Prusia berkembang menjadi kekuatan militer dan politik utama di Eropa. Pemerintahan yang terorganisasi serta militernya yang kuat menjadi faktor penting dalam perkembangan negara Jerman pada abad ke-19. Persaingan antara Prusia dan Austria juga memengaruhi proses penyatuan wilayah-wilayah Jerman.",
+conclusion:"Kebangkitan Prusia merupakan tahap penting dalam sejarah Jerman karena Prusia kemudian menjadi kekuatan utama dalam proses pembentukan Kekaisaran Jerman pada tahun 1871."
+},
+
+{
+title:"9. Die Revolution von 1848 und Otto von Bismarck",
+tags:"Revolution 1848, Bismarck, revolusi, penyatuan Jerman",
+intro:"Revolusi tahun 1848 merupakan gerakan politik yang menuntut kebebasan, persamaan hak, konstitusi, dan persatuan bangsa Jerman. Walaupun revolusi tersebut gagal mencapai seluruh tujuannya, gagasan nasionalisme dan persatuan tetap berkembang hingga akhirnya Jerman disatukan pada tahun 1871.",
+background:"Pada abad ke-19, wilayah Jerman masih terbagi menjadi banyak negara bagian. Masyarakat mulai menginginkan pemerintahan yang lebih demokratis dan persatuan nasional. Selain itu, masalah ekonomi, pengangguran, dan ketidakpuasan terhadap pemerintahan monarki ikut mendorong munculnya gerakan revolusioner di berbagai wilayah Eropa.",
+development:"Pada tahun 1848, demonstrasi dan pemberontakan terjadi di sejumlah negara bagian Jerman. Para wakil rakyat kemudian berkumpul dalam Parlemen Frankfurt untuk membahas pembentukan negara Jerman yang bersatu dengan konstitusi. Namun, perbedaan pendapat dan penolakan dari para penguasa membuat usaha tersebut gagal. Beberapa tahun kemudian, proses penyatuan Jerman berkembang melalui kebijakan Prusia dan kepemimpinan Otto von Bismarck. Penyatuan berlangsung melalui perang melawan Denmark pada 1864, Austria pada 1866, dan Prancis pada 1870–1871.",
+figures:"Otto von Bismarck menjadi tokoh utama dalam proses penyatuan Jerman. Ia menjabat sebagai Menteri Presiden Prusia dan kemudian menjadi kanselir Kekaisaran Jerman. Bismarck menggunakan diplomasi, kekuatan militer, dan strategi politik untuk memperkuat kedudukan Prusia. Tokoh lain dari Revolusi 1848 adalah para anggota Parlemen Frankfurt yang memperjuangkan konstitusi dan persatuan nasional.",
+impact:"Pada tanggal 18 Januari 1871, Kekaisaran Jerman diproklamasikan di Istana Versailles, Prancis. Wilhelm I menjadi kaisar pertama, sedangkan Bismarck menjadi kanselir. Penyatuan ini menandai terbentuknya negara Jerman sebagai kekuatan politik baru di Eropa. Meskipun demikian, sistem pemerintahan yang terbentuk masih didominasi monarki dan elite politik Prusia.",
+conclusion:"Revolusi 1848 memperlihatkan keinginan masyarakat terhadap kebebasan dan persatuan. Sementara itu, Bismarck berhasil mewujudkan penyatuan Jerman melalui strategi politik dan militer."
+},
+
+{
+title:"10. Aufklärung und Französische Revolution",
+tags:"Aufklärung, Pencerahan, Französische Revolution, Kant",
+intro:"Aufklärung atau Zaman Pencerahan merupakan gerakan pemikiran pada abad ke-17 dan ke-18 yang menekankan akal, ilmu pengetahuan, kebebasan berpikir, dan kritik terhadap kekuasaan yang tidak terbatas. Gerakan ini memengaruhi masyarakat Jerman dan perkembangan politik di Eropa.",
+background:"Pada masa sebelumnya, kehidupan masyarakat Eropa sangat dipengaruhi oleh tradisi, gereja, dan monarki. Para pemikir Pencerahan mulai mempertanyakan apakah kekuasaan harus selalu diterima tanpa kritik. Mereka mendorong penggunaan akal manusia untuk memahami alam, masyarakat, hukum, dan pemerintahan.",
+development:"Di wilayah berbahasa Jerman, pemikiran Pencerahan berkembang melalui karya filsafat, sastra, dan ilmu pengetahuan. Para pemikir membahas kebebasan individu, pendidikan, toleransi beragama, dan pentingnya hukum. Pada tahun 1789, Revolusi Prancis meletus dengan tuntutan kebebasan, persamaan, dan persaudaraan. Revolusi ini mengakhiri sistem monarki absolut di Prancis dan menyebarkan gagasan baru mengenai hak warga negara ke berbagai wilayah Eropa.",
+figures:"Tokoh Pencerahan yang terkenal dari wilayah Jerman adalah Immanuel Kant, yang menekankan keberanian manusia untuk menggunakan akalnya sendiri. Tokoh lain adalah Gotthold Ephraim Lessing, yang memperjuangkan toleransi dan pemikiran terbuka. Di Prancis, pemikiran Montesquieu, Voltaire, dan Rousseau ikut memengaruhi perkembangan gagasan politik yang berkaitan dengan Revolusi Prancis.",
+impact:"Gagasan Pencerahan dan Revolusi Prancis mendorong perubahan dalam sistem hukum, pendidikan, dan pemerintahan. Meskipun tidak semua masyarakat menerima perubahan tersebut, gagasan kebebasan dan persamaan hak menjadi dasar penting bagi perkembangan demokrasi modern. Di wilayah Jerman, pemikiran tersebut ikut memengaruhi gerakan liberal dan nasionalisme pada abad ke-19.",
+conclusion:"Aufklärung dan Revolusi Prancis memberikan pengaruh besar terhadap perkembangan pemikiran politik Eropa. Keduanya membantu membentuk gagasan tentang kebebasan, hak manusia, dan pemerintahan berdasarkan hukum."
+},
+
+{
+title:"11. Industrielle Revolution und Karl Marx",
+tags:"Industrielle Revolution, Karl Marx, industrialisasi, buruh",
+intro:"Revolusi Industri merupakan perubahan besar dalam bidang ekonomi dan teknologi yang mengubah masyarakat dari sistem produksi tradisional menuju produksi menggunakan mesin dan pabrik. Perubahan ini juga memengaruhi wilayah Jerman pada abad ke-19.",
+background:"Sebelum industrialisasi, sebagian besar masyarakat bekerja di bidang pertanian, kerajinan, dan perdagangan tradisional. Perkembangan teknologi mesin uap, pertambangan batu bara, industri besi, dan pembangunan jalur kereta api membuka kesempatan bagi pertumbuhan industri dalam skala besar.",
+development:"Industrialisasi di wilayah Jerman berkembang pesat pada abad ke-19, terutama di kawasan Ruhr yang kaya akan batu bara dan sumber daya mineral. Pabrik-pabrik berkembang, transportasi semakin modern, dan jumlah penduduk kota meningkat. Namun, perkembangan industri juga menimbulkan masalah sosial, seperti jam kerja panjang, upah rendah, kondisi kerja berbahaya, dan permukiman buruh yang padat.",
+figures:"Karl Marx merupakan salah satu tokoh pemikir yang terkenal dalam pembahasan perubahan sosial akibat kapitalisme dan industrialisasi. Bersama Friedrich Engels, ia menulis Manifesto Komunis yang diterbitkan pada tahun 1848. Marx mengkritik hubungan antara pemilik modal dan kaum pekerja serta membahas konflik kelas dalam masyarakat industri.",
+impact:"Revolusi Industri mengubah Jerman menjadi salah satu negara industri penting di Eropa. Perkembangan industri meningkatkan produksi dan perdagangan, tetapi juga memperbesar kesenjangan sosial. Kondisi tersebut mendorong munculnya organisasi buruh, gerakan sosial, dan tuntutan terhadap perlindungan pekerja.",
+conclusion:"Revolusi Industri membawa kemajuan teknologi dan ekonomi, tetapi juga menciptakan tantangan sosial. Pemikiran Karl Marx menjadi salah satu respons intelektual terhadap perubahan masyarakat industri."
+},
+
+{
+title:"12. Der Erste Weltkrieg (Perang Dunia I)",
+tags:"Erster Weltkrieg, Perang Dunia I, Kaiser Wilhelm II",
+intro:"Perang Dunia I berlangsung dari tahun 1914 hingga 1918 dan melibatkan banyak negara di Eropa serta berbagai wilayah dunia. Jerman menjadi salah satu negara utama dalam perang tersebut dan mengalami perubahan politik besar setelah kekalahan pada tahun 1918.",
+background:"Sebelum perang, Eropa mengalami persaingan kekuatan militer, kolonialisme, nasionalisme, dan pembentukan aliansi antarnegara. Ketegangan semakin meningkat setelah pembunuhan Archduke Franz Ferdinand dari Austria-Hongaria pada 28 Juni 1914. Peristiwa tersebut memicu rangkaian krisis diplomatik yang kemudian berkembang menjadi perang besar.",
+development:"Jerman bergabung dengan Austria-Hongaria dan Kesultanan Utsmaniyah dalam Blok Sentral. Mereka berhadapan dengan negara-negara Sekutu, termasuk Prancis, Inggris, dan Rusia, yang kemudian diperkuat oleh Amerika Serikat pada tahun 1917. Perang berlangsung di berbagai front dan ditandai dengan penggunaan teknologi militer modern, perang parit, serta kerusakan besar. Pada tahun 1918, kondisi militer dan ekonomi Jerman semakin memburuk.",
+figures:"Kaisar Wilhelm II merupakan pemimpin Jerman pada awal perang. Tokoh militer seperti Paul von Hindenburg dan Erich Ludendorff juga memiliki pengaruh besar dalam strategi perang Jerman. Di pihak Sekutu, terdapat sejumlah pemimpin politik dan militer dari negara-negara yang terlibat.",
+impact:"Pada November 1918, Jerman mengalami revolusi dan Kaisar Wilhelm II turun takhta. Pemerintahan monarki berakhir dan kemudian dibentuk pemerintahan republik. Perang secara resmi berakhir melalui gencatan senjata pada 11 November 1918. Perjanjian Versailles tahun 1919 menetapkan berbagai ketentuan bagi Jerman, termasuk kehilangan wilayah, pembatasan militer, dan kewajiban pembayaran reparasi.",
+conclusion:"Kekalahan dalam Perang Dunia I mengakhiri Kekaisaran Jerman dan membuka jalan bagi berdirinya Republik Weimar. Kondisi setelah perang juga menciptakan masalah politik dan ekonomi yang memengaruhi sejarah Jerman berikutnya."
+},
+
+{
+title:"13. Die Weimarer Republik und der Nationalsozialismus",
+tags:"Weimarer Republik, Hitler, Nationalsozialismus, Nazi",
+intro:"Republik Weimar adalah sistem pemerintahan republik di Jerman yang berdiri setelah Perang Dunia I dan berlangsung dari tahun 1919 hingga 1933. Periode ini ditandai oleh perkembangan demokrasi, tetapi juga menghadapi krisis ekonomi, ketidakstabilan politik, dan meningkatnya ekstremisme.",
+background:"Setelah Kaisar Wilhelm II turun takhta pada November 1918, Jerman mengalami perubahan sistem pemerintahan. Konstitusi baru disahkan pada tahun 1919 dan menjadikan Jerman sebagai republik parlementer. Nama Weimar berasal dari kota tempat majelis nasional menyusun konstitusi. Pemerintahan baru harus menghadapi dampak kekalahan perang dan ketidakpuasan masyarakat terhadap Perjanjian Versailles.",
+development:"Pada awal berdirinya, Republik Weimar menghadapi pemberontakan politik, inflasi yang sangat tinggi pada tahun 1923, serta konflik antara kelompok kiri dan kanan. Pada pertengahan 1920-an, keadaan ekonomi dan politik sempat membaik. Namun, Depresi Besar yang dimulai pada tahun 1929 menyebabkan pengangguran dan kemiskinan meningkat. Situasi tersebut dimanfaatkan oleh Partai Nazi yang menjanjikan pemulihan nasional, tetapi membawa ideologi rasis, antisemitisme, dan kediktatoran.",
+figures:"Adolf Hitler menjadi pemimpin Partai Nazi dan diangkat sebagai Kanselir Jerman pada 30 Januari 1933. Tokoh penting lain dalam pemerintahan Republik Weimar antara lain Friedrich Ebert, presiden pertama republik, dan Paul von Hindenburg, presiden yang mengangkat Hitler sebagai kanselir.",
+impact:"Setelah berkuasa, Hitler menghancurkan sistem demokrasi secara bertahap. Partai-partai politik lain dilarang, kebebasan pers dibatasi, dan kelompok yang dianggap musuh rezim mengalami penganiayaan. Pemerintahan Nazi melakukan diskriminasi dan kekerasan sistematis terhadap orang Yahudi serta kelompok-kelompok lain. Kebijakan tersebut berkembang menjadi Holocaust, yaitu pembunuhan massal terhadap sekitar enam juta orang Yahudi Eropa oleh rezim Nazi dan para kolaboratornya.",
+conclusion:"Republik Weimar menunjukkan tantangan dalam membangun demokrasi setelah perang. Runtuhnya republik dan naiknya Nazi menjadi pelajaran penting tentang bahaya ekstremisme, propaganda, rasisme, serta lemahnya perlindungan terhadap demokrasi dan hak asasi manusia."
+},
+
+{
+title:"14. Der Zweite Weltkrieg und die Teilung Deutschlands",
+tags:"Zweiter Weltkrieg, Perang Dunia II, Nazi, pembagian Jerman",
+intro:"Perang Dunia II berlangsung dari tahun 1939 hingga 1945 dan menjadi konflik global yang membawa kehancuran besar. Jerman di bawah pemerintahan Nazi menjadi salah satu kekuatan utama yang memulai perang di Eropa dan bertanggung jawab atas berbagai kejahatan perang serta genosida.",
+background:"Setelah berkuasa pada tahun 1933, Adolf Hitler menjalankan kebijakan persenjataan kembali, ekspansi wilayah, dan penghapusan pembatasan militer yang ditetapkan setelah Perang Dunia I. Pemerintah Nazi juga menjalankan kebijakan rasis dan antisemitisme. Pada 1 September 1939, Jerman menyerang Polandia, yang kemudian mendorong Inggris dan Prancis menyatakan perang terhadap Jerman.",
+development:"Perang meluas ke berbagai kawasan Eropa, Afrika Utara, Asia, dan Pasifik. Jerman pada awalnya berhasil menguasai banyak wilayah Eropa, tetapi kemudian mengalami kekalahan dalam berbagai pertempuran. Pada tahun 1945, pasukan Sekutu dari berbagai arah memasuki wilayah Jerman. Pemerintahan Nazi runtuh dan Jerman menyerah tanpa syarat pada Mei 1945. Setelah perang, wilayah Jerman dibagi menjadi empat zona pendudukan yang dikelola oleh Amerika Serikat, Inggris, Prancis, dan Uni Soviet.",
+figures:"Adolf Hitler merupakan pemimpin rezim Nazi selama perang. Tokoh Sekutu yang berperan dalam akhir perang antara lain Winston Churchill, Franklin D. Roosevelt, Harry S. Truman, dan Joseph Stalin. Kebijakan dan keputusan para pemimpin tersebut turut memengaruhi pengaturan wilayah Eropa setelah perang.",
+impact:"Pada tahun 1949, wilayah pendudukan berkembang menjadi dua negara. Di bagian barat berdiri Republik Federal Jerman atau Bundesrepublik Deutschland (BRD), sedangkan di bagian timur berdiri Republik Demokratik Jerman atau Deutsche Demokratische Republik (DDR). Pembagian ini mencerminkan perbedaan sistem politik dan ekonomi antara blok Barat dan blok Timur. Berlin juga terbagi menjadi bagian Barat dan Timur.",
+conclusion:"Perang Dunia II menghancurkan pemerintahan Nazi dan mengubah Jerman secara mendasar. Pembagian Jerman menjadi dua negara kemudian menjadi salah satu simbol utama Perang Dingin."
+},
+
+{
+title:"15. Die Zeiten des Kalten Kriegs (Masa Perang Dingin)",
+tags:"Kalter Krieg, Perang Dingin, DDR, BRD, Berlin",
+intro:"Perang Dingin merupakan persaingan politik, militer, ekonomi, dan ideologi antara blok Barat yang dipimpin Amerika Serikat dan blok Timur yang dipimpin Uni Soviet. Setelah Perang Dunia II, Jerman menjadi salah satu wilayah utama yang memperlihatkan perpecahan kedua blok tersebut.",
+background:"Setelah tahun 1945, Jerman berada di bawah pendudukan empat negara pemenang perang. Perbedaan kepentingan antara negara-negara Barat dan Uni Soviet semakin besar. Pada tahun 1949, terbentuk dua negara Jerman dengan sistem yang berbeda. Jerman Barat menerapkan sistem demokrasi parlementer dan ekonomi pasar sosial, sedangkan Jerman Timur menerapkan sistem sosialis dengan dominasi Partai Persatuan Sosialis Jerman.",
+development:"Perpecahan semakin terlihat ketika banyak warga Jerman Timur pindah ke Jerman Barat melalui Berlin. Untuk menghentikan perpindahan tersebut, pemerintah Jerman Timur mulai membangun Tembok Berlin pada 13 Agustus 1961. Tembok ini memisahkan Berlin Barat dan Berlin Timur serta menjadi simbol pembatas antara dua sistem politik. Selama beberapa dekade, hubungan kedua negara mengalami ketegangan, tetapi juga terdapat usaha diplomasi dan kerja sama terbatas.",
+figures:"Tokoh penting dalam periode ini antara lain Konrad Adenauer, kanselir pertama Jerman Barat; Willy Brandt, yang menjalankan kebijakan Ostpolitik untuk memperbaiki hubungan dengan negara-negara Eropa Timur; dan Erich Honecker, pemimpin Jerman Timur pada masa pembangunan Tembok Berlin hingga menjelang keruntuhannya.",
+impact:"Perang Dingin memengaruhi kehidupan masyarakat Jerman dalam bidang politik, ekonomi, pendidikan, dan kebebasan bergerak. Warga Jerman Timur mengalami pembatasan kebebasan politik dan perjalanan. Sementara itu, Jerman Barat berkembang dengan dukungan ekonomi dari negara-negara Barat. Perubahan politik di Eropa Timur pada akhir 1980-an kemudian membuka jalan bagi runtuhnya Tembok Berlin.",
+conclusion:"Perang Dingin menjadikan Jerman sebagai simbol perpecahan dunia menjadi dua blok. Periode ini berakhir secara bertahap ketika perubahan politik di Eropa Timur mendorong proses penyatuan kembali Jerman."
+},
+
+{
+title:"16. Die Wiedervereinigung (Penyatuan Kembali Jerman)",
+tags:"Wiedervereinigung, reunifikasi, Tembok Berlin, 1990",
+intro:"Wiedervereinigung atau penyatuan kembali Jerman merupakan peristiwa ketika Jerman Timur dan Jerman Barat kembali menjadi satu negara pada 3 Oktober 1990. Peristiwa ini mengakhiri pembagian Jerman yang berlangsung sejak tahun 1949.",
+background:"Selama beberapa dekade, Jerman terbagi menjadi dua negara dengan sistem politik dan ekonomi yang berbeda. Pada akhir 1980-an, Uni Soviet mulai menjalankan perubahan politik dan ekonomi. Gerakan masyarakat di berbagai negara Eropa Timur semakin kuat menuntut kebebasan dan reformasi. Di Jerman Timur, demonstrasi besar terjadi di sejumlah kota dan masyarakat menuntut perubahan pemerintahan serta kebebasan bepergian.",
+development:"Pada 9 November 1989, pemerintah Jerman Timur mengumumkan perubahan aturan perjalanan yang menyebabkan perbatasan Berlin dibuka. Warga dari kedua bagian Berlin kemudian dapat melewati perbatasan dengan lebih bebas. Peristiwa ini dikenal sebagai runtuhnya Tembok Berlin. Setelah itu, proses politik dan diplomatik dilakukan untuk mempersiapkan penyatuan kedua negara. Pada 3 Oktober 1990, Jerman Timur bergabung dengan Republik Federal Jerman berdasarkan ketentuan penyatuan.",
+figures:"Tokoh penting dalam proses penyatuan kembali antara lain Helmut Kohl, kanselir Jerman Barat yang mendukung penyatuan; Mikhail Gorbachev, pemimpin Uni Soviet yang mendorong perubahan hubungan internasional; serta para aktivis dan masyarakat Jerman Timur yang memperjuangkan kebebasan.",
+impact:"Penyatuan kembali membawa perubahan besar dalam kehidupan politik dan ekonomi Jerman. Wilayah bekas Jerman Timur harus menyesuaikan sistem pemerintahan dan ekonominya dengan sistem Jerman Barat. Proses tersebut membutuhkan biaya besar dan menghadirkan tantangan sosial, seperti perbedaan kesempatan kerja, pendapatan, dan pembangunan antarwilayah. Meskipun demikian, penyatuan kembali memperkuat posisi Jerman sebagai negara demokratis yang bersatu di Eropa.",
+conclusion:"Wiedervereinigung menjadi salah satu peristiwa paling penting dalam sejarah modern Jerman. Penyatuan pada 3 Oktober 1990 mengakhiri pembagian negara dan menjadi simbol kebebasan, persatuan, serta perubahan politik di Eropa."
+}
+
+];
+
+const container = document.getElementById("materi");
+
+function render(data) {
+  container.innerHTML = "";
+  if (data.length === 0) {
+    container.innerHTML = "<p>Materi tidak ditemukan. Coba kata kunci lain.</p>";
+    return;
+  }
+
+  data.forEach((t) => {
+    const article = document.createElement("details");
+    article.className = "topic";
+
+    const summary = document.createElement("summary");
+    summary.textContent = t.title;
+
+    const content = document.createElement("div");
+    content.className = "content";
+
+    const tags = t.tags.split(",").map(tag =>
+      `<span class="tag">${tag.trim()}</span>`
+    ).join("");
+
+    content.innerHTML = `
+      <div>${tags}</div>
+
+      <h3>Pengantar</h3>
+      <p>${t.intro}</p>
+
+      <h3>Latar Belakang Sejarah</h3>
+      <p>${t.background}</p>
+
+      <h3>Perkembangan dan Peristiwa Penting</h3>
+      <p>${t.development}</p>
+
+      <h3>Tokoh-Tokoh Penting</h3>
+      <p>${t.figures}</p>
+
+      <h3>Dampak terhadap Sejarah Jerman</h3>
+      <p>${t.impact}</p>
+
+      <h3>Kesimpulan</h3>
+      <p>${t.conclusion}</p>
+    `;
+
+    article.appendChild(summary);
+    article.appendChild(content);
+    container.appendChild(article);
+  });
+}
+
+render(topics);
+
+document.getElementById("search").addEventListener("input", function() {
+  const keyword = this.value.toLowerCase();
+  const filtered = topics.filter(t =>
+    (t.title + " " + t.tags + " " + t.intro + " " +
+     t.background + " " + t.development + " " +
+     t.figures + " " + t.impact).toLowerCase().includes(keyword)
+  );
+  render(filtered);
 });
 </script>
+
 </body>
 </html>
+
